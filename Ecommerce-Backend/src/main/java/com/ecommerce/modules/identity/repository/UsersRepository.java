@@ -1,6 +1,7 @@
 package com.ecommerce.modules.identity.repository;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.UUID;
 
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -10,8 +11,8 @@ import com.ecommerce.util.Status;
 
 public interface UsersRepository extends JpaRepository<Users, UUID>{
 
-	Users findByEmail(String email);
-	Users findByPhone(Long phone);
+	Optional<Users> findByEmail(String email);
+	Optional<Users> findByPhone(Long phone);
 	List<Users> findByStatus(Status status);
 	
 }

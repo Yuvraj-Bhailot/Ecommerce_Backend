@@ -36,8 +36,6 @@ public class Users {
 	private Long phone;
 	@Enumerated(EnumType.STRING)
 	private Status status;
-	@Column(name = "email_verified_at")
-	private LocalDateTime emailVerifiedAt;
 	@Column(name = "created_at")
 	private LocalDateTime createdAt;
 	@Column(name = "update_at")

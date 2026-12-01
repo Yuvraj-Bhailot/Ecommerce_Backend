@@ -35,7 +35,6 @@ public class UsersDto {
 	@NotNull
 	@NotBlank
 	private Status status;
-	private LocalDateTime emailVerifiedAt;
 	private LocalDateTime createdAt;
 	private LocalDateTime updateAt;
 	private UserRole userRole;

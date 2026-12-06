@@ -4,6 +4,7 @@ import java.time.LocalDateTime;
 import java.util.UUID;
 import java.util.Locale.Category;
 
+import com.ecommerce.modules.identity.entity.Users;
 import com.ecommerce.util.Status;
 
 import jakarta.persistence.ManyToOne;
@@ -17,7 +18,7 @@ import lombok.Setter;
 public class ProductsDto {
 	
 	private UUID id;
-	private UUID sellerId;
+	private Users sellerId;
 	@NotNull
 	@NotBlank
 	private String title;

@@ -23,7 +23,6 @@ public class CartItem {
 	@GeneratedValue(strategy = GenerationType.UUID)
 	private UUID id;
 	private Integer quantity;
-	private Double price;
 	@Column(name = "added_at")
 	private LocalDateTime addedAt;
 
